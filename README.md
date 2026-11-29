@@ -1,10 +1,3 @@
-<!-- PAI-SG-LINKS:BEGIN -->
-## Project Links
-
-- [Project Portal](https://statera-workshop.github.io/#repo-lm_dec_long_hybridgru_rope_w1024)
-- [Statera Workshop Portal](https://statera-workshop.github.io/)
-<!-- PAI-SG-LINKS:END -->
-
 # LM_Dec_Long_HybridGRU_RoPE_W1024
 
 HybridGRU_RoPE_W1024 - Long family, decoder-only byte-level language model, standardised in the Statera Working Group Language Model library.
@@ -31,6 +24,9 @@ All models share one protocol: 256-byte vocabulary, dim 512, 6 layers, 8 heads x
 - Causality check: pass (largest change of earlier outputs 0.0e+00)
 - Overfit check (4 x 256 bytes): 5.695 -> 0.001 nats, pass
 - LM-02 enwik8 (200M tokens): valid 1.395 / test 1.381 bits per byte
+- LM-02 enwik8 (200M tokens, seed 2): valid 1.393 / test 1.379 bits per byte
+- LM-02 enwik8 (200M tokens, seed 3): valid 1.393 / test 1.378 bits per byte
+- LM-02 enwik8 (1B tokens): valid 1.324 / test 1.323 bits per byte
 - LM-05 recall `lm05v3`: 4 pairs @ 512: 1.00 (keys removed 0.16); 4 pairs @ 2048: 0.02 (keys removed 0.02); 16 pairs @ 512: 1.00 (keys removed 0.04); 16 pairs @ 2048: 0.01 (keys removed 0.01)
 - LM-06 memory update `lm06`: @512: latest 1.00, unchanged 1.00, stale 0.00; @2048: latest 0.21, unchanged 0.01, stale 0.01
 
